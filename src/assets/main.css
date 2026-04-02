@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #38bdf8;
+  --grad: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  --header-bg: rgba(30, 41, 59, 0.95);
+  --bg-main: #f8fafc;
+  --text-dark: #0f172a;
+  --text-light: #64748b;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  background-image: radial-gradient(#cbd5e1 0.6px, transparent 0.6px);
+  background-size: 24px 24px;
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
