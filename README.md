@@ -7,7 +7,6 @@
 - **Búsqueda Dinámica:** Agrega ciudades a tu lista personalizada mediante búsqueda directa.
 - **Gestión de Lista:** Visualiza múltiples ciudades simultáneamente y elimina las que ya no necesites.
 - **Pronóstico Detallado:** Vista profunda de 5 días con visualización de datos mediante gráficos.
-- **Diseño Glassmorphism:** Interfaz moderna con efectos de desenfoque, tipografía Inter y un sistema de emojis vibrantes para una mejor interpretación visual.
 - **Totalmente Responsivo:** Optimizado para una experiencia perfecta en equipos de escritorio, tablets y móviles.
 
 ## 🛠️ Tecnologías Utilizadas
