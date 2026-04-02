@@ -18,9 +18,3 @@
 - **Axios:** Cliente HTTP para el consumo de la API de OpenWeather.
 - **Chart.js & Vue-Chartjs:** Renderizado de gráficos de tendencia de temperatura.
 - **CSS3:** Custom properties, Flexbox, Grid y animaciones personalizadas.
-
-## 📦 Instalación en tu equipo
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/tu-usuario/clima-app-pro.git](https://github.com/tu-usuario/clima-app-pro.git)
